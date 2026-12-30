@@ -132,3 +132,7 @@ Most resume tools either score a file or rewrite it with extra claims. This proj
 - Python 3.11+
 - OpenAI API key
 - Text-based PDF or DOCX resume
+
+## License
+
+MIT
