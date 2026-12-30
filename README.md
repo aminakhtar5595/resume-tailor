@@ -6,6 +6,10 @@
 
 Upload a resume, paste the posting, and get an estimated ATS score, keyword gaps, and a downloadable PDF or DOCX.
 
+![Upload a resume and paste a job description](./assets/demo-input.png)
+
+In this sample run, a backend resume is compared with a posting that asks for Python, FastAPI, SQL, Docker, and Kubernetes.
+
 ## See it in 30 seconds
 
 ```bash
@@ -46,6 +50,12 @@ Open the local URL, upload a resume, paste a job description, and click **Optimi
 
 The score is an estimate. It is not a ranking from Workday, Greenhouse, or Taleo.
 
+![ATS score and resume analysis for the sample backend role](./assets/demo-analysis.png)
+
+The sample resume scores **74 / 100**. Python, FastAPI, SQL, and Docker match. Kubernetes does not.
+
+![Matched keywords, missing keywords, and optimization summary](./assets/demo-keywords.png)
+
 ## Run one optimization
 
 1. Upload a text-based PDF or DOCX resume
@@ -78,6 +88,10 @@ The model may rephrase, reorder, and emphasize existing experience. It may not a
 | Standard ATS section headings | Pretending a missing requirement is present |
 
 If the job asks for a skill the resume does not show, the tool lists it under **Missing Keywords**.
+
+![Optimized resume preview using only facts from the original file](./assets/demo-resume.png)
+
+![Download the optimized resume as DOCX or PDF](./assets/demo-downloads.png)
 
 ## Project layout
 
